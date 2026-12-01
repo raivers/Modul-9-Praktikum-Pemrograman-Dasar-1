@@ -7,7 +7,7 @@ for i in range(n1):
 
 n3 = input()
 
-for k, v, in stock.items():
+for k, v in stock.items():
     print(k + " : " + str(v))
 
 if n3 in stock:
